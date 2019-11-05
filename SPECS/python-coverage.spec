@@ -123,9 +123,9 @@ popd
 %endif
 
 %changelog
-* Wed Apr 03 2019 Tomas Orsava <torsava@redhat.com> - 4.5.1-4
-- Bumping due to problems with modular RPM upgrade path (#1695587)
-- Related: rhbz#1693974
+* Thu Apr 25 2019 Tomas Orsava <torsava@redhat.com> - 4.5.1-4
+- Bumping due to problems with modular RPM upgrade path
+- Resolves: rhbz#1695587
 
 * Wed Aug 08 2018 Lumír Balhar <lbalhar@redhat.com> - 4.5.1-3
 - Remove unversioned binaries from python2 subpackage
